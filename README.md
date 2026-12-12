@@ -2,12 +2,6 @@
 <p align="center"><img src=".github/banner-figure.png" alt="Acute Visual Habituation Kinetics as an Early Marker of Post-Traumatic Epilepsy" width="100%"></p>
 <!-- /umbrella-banner -->
 
-<!-- /umbrella-banner -->
-
-<!-- /umbrella-banner -->
-
-<!-- /umbrella-banner -->
-
 # Acute Visual-Habituation Kinetics as a Candidate Predictor of Later Seizure-Like Activity
 
 **A longitudinal larval-zebrafish study combining pressure-wave injury, 60-fps infrared video
