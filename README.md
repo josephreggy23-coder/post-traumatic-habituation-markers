@@ -270,7 +270,7 @@ source .venv/bin/activate
 Then run:
 
 ```bash
-pip install -r requirements-tested.txt
+python -m pip install -r requirements-tested.txt
 python run_all.py
 pytest
 ```
