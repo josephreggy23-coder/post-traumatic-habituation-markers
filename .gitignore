@@ -15,9 +15,8 @@ dist/
 # Excel lock files
 ~$*.xlsx
 
-.DS_Store
-
 # Editor / OS
+.DS_Store
 .idea/
 .vscode/
 Thumbs.db
