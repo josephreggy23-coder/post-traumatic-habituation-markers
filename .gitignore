@@ -27,3 +27,6 @@ coverage.xml
 *.log
 *.swp
 desktop.ini
+
+# LibreOffice lock files
+.~lock.*#
