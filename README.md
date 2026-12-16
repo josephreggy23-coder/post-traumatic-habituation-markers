@@ -242,7 +242,7 @@ expression, and confirm the endpoint electrophysiologically.
 
 ## Reproduce the analysis
 
-The tested environment uses Python 3.14.4. Exact tested package versions are listed in
+The tested environment uses Python 3.14.4 (Python 3.11 or newer is required). Exact tested package versions are listed in
 `requirements-tested.txt`. Run all commands from the repository root.
 
 ```bash
