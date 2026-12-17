@@ -11,6 +11,7 @@ tracking, dark-flash habituation, clutch-aware prediction, and orthogonal molecu
 [Analysis](docs/methods-and-analysis.md) ·
 [Full results](RESULTS.md) ·
 [Data provenance](docs/data-provenance.md) ·
+[Data dictionary](docs/data-dictionary.md) ·
 [Reproduce](#reproduce-the-analysis)
 
 ## Project overview
