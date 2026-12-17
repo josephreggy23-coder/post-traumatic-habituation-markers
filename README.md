@@ -305,7 +305,7 @@ documentation. See [data provenance](docs/data-provenance.md),
 
 ```text
 data/                             canonical workbook, manifest, and source-data notes
-docs/                             methods, provenance, field definitions, and AI-use disclosure
+docs/                             methods, provenance, field definitions, file conventions, and AI-use disclosure
 results/figures/                  generated 300-dpi figures
 results/tables/                   generated analysis-ready tables
 results/all_statistics.csv        machine-readable statistics ledger
